@@ -28,7 +28,7 @@ $ yum update -y && yum install -y graphviz
 $ apt-get update -y && apt-get install -y graphviz
 ```
 
-_Note: more downloads for RedHat, CentOS, Fedora, Ubuntu, Solaris and Windows are [here](http://www.graphviz.org/Download..php)._
+_Note: more downloads for RedHat, CentOS, Fedora, Ubuntu, Solaris, Windows and etc. are [here](http://www.graphviz.org/Download..php)._
 
 ## Verify Graphviz installation
 
