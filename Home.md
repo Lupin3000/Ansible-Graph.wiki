@@ -32,7 +32,7 @@ _Note: more downloads RedHat, CentOS, Fedora, Ubuntu, Solaris and Windows are [h
 
 ## Verify Graphviz installation
 
-**all systems**
+**More or less all systems**
 
 ```
 $ twopi -V
