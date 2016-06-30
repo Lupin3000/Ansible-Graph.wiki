@@ -1,3 +1,5 @@
+# Fix issue executable not found
+
 On some systems (_like Mac OS X_) the Graphviz dot executable is not found (_even if the PATH variable is set correct_). The following solution helps to solve.
 
 ```
