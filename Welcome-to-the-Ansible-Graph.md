@@ -1,6 +1,4 @@
-# Welcome to the Ansible-Graph wiki!
-
-## Install Graphviz
+# Install Graphviz
 
 **Install Graphviz on Mac OS X**
 
